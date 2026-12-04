@@ -20,7 +20,7 @@ In your GitHub Actions workflow, use this action like so:
 
 ```yaml
       - name: Install uv from PyPI
-        uses: install-pinned/uv@9f6ad516f03e459d2da96c3da2e0d515f0ba2380  # 0.13.12
+        uses: install-pinned/uv@fef97c9a211b68c00fbe9aa7e53973548a07bc19  # 0.13.13
 ```
 
 You can [set up Dependabot](https://docs.github.com/en/code-security/dependabot/working-with-dependabot/keeping-your-actions-up-to-date-with-dependabot#example-dependabotyml-file-for-github-actions)
